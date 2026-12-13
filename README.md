@@ -25,7 +25,7 @@ Uso IA como assistente no dia a dia, e reviso, testo e respondo pelo código que
 
 Busco **estágio ou vaga júnior** como desenvolvedor Full Stack ou Back-end, para aprender com um time experiente e contribuir desde o começo. Também aceito **freelances**.
 
-📧 **snopeyhsffof@gmail.com**
+📧 **franklindev2009@gmail.com**
 
 ---
 
