@@ -67,7 +67,7 @@ Posso apresentar o código e a arquitetura em entrevista.
 
 | Nível | Tecnologias |
 |---|---|
-| **Avançado** | Lua, HTML5, CSS3, MariaDB, Windows |
+| **Avançado** | Lua, HTML5, CSS3, MariaDB, Windows, Manutenção de PC |
 | **Intermediário** | Python, SQL, MySQL, Electron, Git, GitHub Actions, Google Cloud, Linux |
 | **Estudando** | JavaScript, Java, C#, Node.js, Vue.js, Cloudflare D1, Unity, Unreal Engine |
 
