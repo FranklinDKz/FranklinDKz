@@ -18,8 +18,7 @@
 Gosto de criar coisas que as pessoas realmente usam. Comecei no ecossistema **FiveM**, onde mantenho uma comunidade e uma loja de produtos digitais (DK RP). Atender clientes de verdade me ensinou que programar não termina quando o código roda: vem o suporte, o deploy, a segurança e a manutenção.
 
 Desde então já trabalhei em plataforma web com pagamentos e painel administrativo, APIs, aplicativos desktop para Windows e sistemas de licenciamento.
-
-Uso IA como assistente no dia a dia, e reviso, testo e respondo pelo código que entrego.
+respondo pelo código que entrego.
 
 ## Objetivo
 
