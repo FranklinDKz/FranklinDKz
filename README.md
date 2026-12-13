@@ -31,29 +31,6 @@ Plataforma web completa para distribuir resources, vender bases e prestar suport
 - **Checkout com confirmação no servidor** antes de liberar acesso, e downloads protegidos com limite diário
 - Testes (`core.test.ts`) e **CI no GitHub Actions**
 
-### ☕ [Sala Livre](https://github.com/FranklinDKz/sala-livre)
-Agenda de salas que impede reservas em conflito.
-`Java 21` `Spring Boot` `Flyway` `H2` `Docker`
-- Regra de negócio testada: sem sobreposição, janela de horário, blocos de 30 min
-- **Transação com bloqueio de linha** para evitar condição de corrida em reservas simultâneas
-- API REST com `400/404/409` coerentes, migrations Flyway, Dockerfile e **CI**
-
-### 🐍 [Bancada](https://github.com/FranklinDKz/bancada-service-desk)
-Ordens de serviço de TI com painel web e API em Python.
-`Python` `API REST (docs em /docs)` `SQLite` `Docker`
-- Filtros, busca, exportação CSV, seed de dados e **testes automatizados com CI**
-
-### 🛠️ [DK Game Optimizer](https://github.com/FranklinDKz/dk-game-optimizer)
-Aplicativo desktop para Windows 10/11 com ajustes de jogos e manutenção.
-`C#` `.NET` `PowerShell`
-- Detecção de hardware, **ações com prévia do comando, confirmação, log e backup** de valores do Registro para reversão
-- Limpeza segura (ignora arquivos recentes/bloqueados e pastas fora da lista permitida)
-- Projeto de testes e **pipeline de build**
-
-### 🎮 [GRW DK RP Panel](https://github.com/FranklinDKz/GRW-DKRP-Panel)
-Painel Windows em PT-BR para Ghost Recon Wildlands (solo/offline): manipulação de memória com verificação de assinatura antes de qualquer patch, instalador e releases. Licença GPL-3.0 com código-fonte de dependências incluído.
-`C#` `PowerShell`
-
 ---
 
 ## 🔒 Trabalho em repositórios privados
@@ -73,57 +50,44 @@ Posso apresentar o código e a arquitetura em entrevista.
 ## 🧰 Stack
 
 **Linguagens**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) - Estudando
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) - Estudando
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) - Intermediario
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) - Estudando
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) - avançado
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)- Intermedio
+
 
 **Back-end & Front-end**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) - Estudando
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) - Intermediario
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) - Estudando
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) - avançado
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) - avançado
 
 **Dados**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) - Intermediario
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) - avançado
+![Cloudflare](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white) - Estudando
 
 **Infra & Ferramentas**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) - Intermediario
+![GitHub](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) - Intermediario
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) - Intermediario
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) - Intermediario
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) - Avançado
 
-**Game engines:** Unity · Unreal Engine (estudo)
+**Game engines:** Unity · Unreal Engine (estudando)
 
 ---
 
-## ⚙️ Práticas de engenharia
-
-- **Migrations versionadas** (Flyway, Wrangler/D1) em vez de banco alterado à mão
-- **Testes automatizados e CI** nos projetos públicos
-- **Segredos fora do Git** (`.dev.vars.example`, variáveis de ambiente)
-- **Validação no servidor**: pagamento, licença e acesso nunca dependem do cliente
-- **Docker** e documentação de execução local passo a passo, com README em PT-BR e EN
 - Uso IA como assistente, mas **reviso, testo e respondo pelo código e pela arquitetura**
 
 ---
 
 ## 🔐 Infra, redes e segurança
 
-Deploy em **Cloudflare, Google Cloud, VPS Linux/Windows, Render, Railway** e outros. DNS e domínios, variáveis de ambiente, banco remoto, autenticação e controle de acesso, proteção de APIs, ofuscação de código, análise de vulnerabilidades, fundamentos de TCP/IP, HTTP/HTTPS e DNS.
+Deploy em **Cloudflare, Google Cloud, VPS Linux/Windows, Render, Railway, AWS, Aiven, Heid, Xampp, VPS** e outros. DNS e domínios, variáveis de ambiente, banco remoto, autenticação e controle de acesso, proteção de APIs, ofuscação de código, análise de vulnerabilidades, fundamentos de TCP/IP, HTTP/HTTPS e DNS.
 
 ---
 
