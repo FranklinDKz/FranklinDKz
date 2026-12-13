@@ -1,105 +1,103 @@
-<h1 align="center">Franklin · DK RP</h1>
+<h1 align="center">Olá, eu sou o Franklin 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack</b><br/>
-  Técnico em Informática (Instituto Federal, 2º ano)
+  <b>Desenvolvedor Full Stack em formação</b><br/>
+  Técnico em Informática no Instituto Federal (2º ano) · Remoto ou híbrido
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/TyttP5qAMZ"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@dkfivemrp"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Aberto%20a-Est%C3%A1gio%20%7C%20J%C3%BAnior%20%7C%20Freelance-16a34a?style=for-the-badge" />
+  <a href="mailto:snopeyhsffof@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://discord.gg/TyttP5qAMZ"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://www.youtube.com/@dkfivemrp"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
 ---
 
-## 👋 Sobre
+## Sobre mim
 
-Desenvolvo e publico software que outras pessoas usam: **plataforma web com pagamentos e painel administrativo, APIs com migrations e testes, aplicativos desktop para Windows e sistemas de licenciamento**. Boa parte do meu trabalho vem do ecossistema **FiveM**, onde mantenho uma comunidade, uma loja e produtos digitais com clientes reais, o que me ensinou a lidar com suporte, deploy, segurança e manutenção de verdade.
+Gosto de criar coisas que as pessoas realmente usam. Comecei no ecossistema **FiveM**, onde mantenho uma comunidade e uma loja de produtos digitais (DK RP). Atender clientes de verdade me ensinou que programar não termina quando o código roda: vem o suporte, o deploy, a segurança e a manutenção.
 
-Procuro **estágio ou vaga júnior** como desenvolvedor Full Stack.
+Desde então já trabalhei em plataforma web com pagamentos e painel administrativo, APIs, aplicativos desktop para Windows e sistemas de licenciamento.
 
----
+Uso IA como assistente no dia a dia, e reviso, testo e respondo pelo código que entrego.
 
-## 🚀 Projetos em destaque
+## Objetivo
 
-### 🌐 [ScR Community](https://github.com/FranklinDKz/scr-community-fivem)
-Plataforma web completa para distribuir resources, vender bases e prestar suporte.
-`TypeScript` `Cloudflare Workers` `D1 (SQL)` `R2` `Vite`
-- API serverless no **Cloudflare Workers**, banco **D1** com **migrations versionadas** e arquivos privados no **R2**
-- Login por e-mail/senha e por **Discord**, sessão persistente, perfil e **painel administrativo**
-- **Checkout com confirmação no servidor** antes de liberar acesso, e downloads protegidos com limite diário
-- Testes (`core.test.ts`) e **CI no GitHub Actions**
+Busco **estágio ou vaga júnior** como desenvolvedor Full Stack ou Back-end, para aprender com um time experiente e contribuir desde o começo. Também aceito **freelances**.
+
+📧 **snopeyhsffof@gmail.com**
 
 ---
 
-## 🔒 Trabalho em repositórios privados
+## Projetos
 
-Além dos projetos públicos, mantenho código comercial privado, entre eles:
+### ScR Community
+Plataforma web para distribuir recursos de FiveM, vender bases e prestar suporte. *(código privado)*
 
-- **Plataforma de licenciamento:** API de licenças, painel web e bot de Discord para entregas
-- **Instalador desktop em Electron:** login por licença, checagem de IP, download com retomada, instalador NSIS e versão portable
-- **Scanner desktop de bases FiveM:** analisa Lua, SQL, cfg e arquivos de streaming, procura falhas de segurança e malware e gera relatórios em `.txt`, `.md` e `.pdf`
-- **ScR Stream:** transmissão de tela e áudio para calls do Discord
-- **Bases FiveM multi-framework** e documentação técnica das bases
+- API serverless em Cloudflare Workers, banco D1 (SQL) com migrations versionadas e arquivos privados no R2
+- Login por e-mail ou Discord, perfil e painel administrativo
+- Pagamento confirmado no servidor antes de liberar o download
+- Testes e CI com GitHub Actions
+
+`TypeScript` `Cloudflare Workers` `D1` `R2` `Vite`
+
+### [ScR Stream](https://github.com/FranklinDKz/scr-stream-downloads)
+Aplicativo para Windows que transmite tela e áudio em chamadas do Discord, com instalador e versão portátil.
+
+### [ALFY](https://github.com/FranklinDKz/ALFY)
+Player de música no navegador, com busca, fila de reprodução, tema personalizável e layout responsivo. Feito sem framework.
+
+`HTML5` `CSS3` `JavaScript`
+
+### [Faith Clash](https://github.com/FranklinDKz/Faith-Clash)
+Jogo de combate 3D em desenvolvimento inicial, com um modo de treino jogável.
+
+`Unity 6` `C#`
+
+### Outros trabalhos (código privado)
+- API de licenças com painel web e bot de Discord para entregas
+- Instalador desktop em Electron, com login por licença e download com retomada
+- Scanner de bases FiveM que procura falhas de segurança e malware e gera relatórios
 
 Posso apresentar o código e a arquitetura em entrevista.
 
 ---
 
-## 🧰 Stack
+## Habilidades técnicas
 
-**Linguagens**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) - Estudando
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) - Estudando
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) - Intermediario
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) - Estudando
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) - avançado
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)- Intermedio
+| Nível | Tecnologias |
+|---|---|
+| **Avançado** | Lua, HTML5, CSS3, MariaDB, Windows |
+| **Intermediário** | Python, SQL, MySQL, Electron, Git, GitHub Actions, Google Cloud, Linux |
+| **Estudando** | JavaScript, Java, C#, Node.js, Vue.js, Cloudflare D1, Unity, Unreal Engine |
 
+**Infraestrutura:** deploy em Cloudflare, Google Cloud, AWS, Render, Railway, Aiven e VPS Linux ou Windows; DNS e domínios, variáveis de ambiente e banco de dados remoto.
 
-**Back-end & Front-end**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) - Estudando
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) - Intermediario
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) - Estudando
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) - avançado
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) - avançado
+**Segurança e redes:** autenticação e controle de acesso, proteção de APIs, análise de vulnerabilidades, fundamentos de TCP/IP, HTTP/HTTPS e DNS.
 
-**Dados**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) - Intermediario
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) - avançado
-![Cloudflare](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white) - Estudando
+**Suporte e hardware:** montagem, manutenção e diagnóstico de computadores, notebooks e consoles.
 
-**Infra & Ferramentas**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) - Intermediario
-![GitHub](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) - Intermediario
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) - Intermediario
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) - Intermediario
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) - Avançado
+## Como eu trabalho
 
-**Game engines:** Unity · Unreal Engine (estudando)
+- **Aprendo na prática:** estudo o que o projeto pede e coloco em uso
+- **Resolvo problemas:** investigo a causa antes de corrigir
+- **Penso em quem usa:** a experiência com clientes me ensinou a ouvir e explicar com clareza
+- **Acompanho até o fim:** publico, dou suporte e mantenho o que construí
 
 ---
 
-- Uso IA como assistente, mas **reviso, testo e respondo pelo código e pela arquitetura**
-
----
-
-## 🔐 Infra, redes e segurança
-
-Deploy em **Cloudflare, Google Cloud, VPS Linux/Windows, Render, Railway, AWS, Aiven, Heid, Xampp, VPS** e outros. DNS e domínios, variáveis de ambiente, banco remoto, autenticação e controle de acesso, proteção de APIs, ofuscação de código, análise de vulnerabilidades, fundamentos de TCP/IP, HTTP/HTTPS e DNS.
-
----
-
-## 🎓 Formação & Conquistas
+## Formação e conquistas
 
 - 🎓 **Técnico em Informática**, Instituto Federal (2º ano)
-- 🥇 **1º lugar**, evento acadêmico FAPAZ, projeto **E-Lixo Zero**
-- 🌎 XI Bienal · SIAI 2025 e 2026 
-- (IF) Interfaces 2026
+- 🥇 **1º lugar** em evento acadêmico da FAPAZ, com o projeto **E-Lixo Zero**
+- 🌎 Participação: XI Bienal, SIAI 2025 e 2026, Interfaces 2026
 - 📖 One Way / Monkey Academy
-- 🖥️ Base em hardware e suporte: montagem, manutenção e diagnóstico de PCs, notebooks e consoles
+
+## Idiomas
+
+- **Português:** nativo
+- **Inglês:** básico
 
 ---
 
-<p align="center"><i>Construindo, aprendendo e melhorando um projeto por vez.</i></p>
+<p align="center"><i>Obrigado pela visita. Se fizer sentido para a sua equipe, vamos conversar!</i></p>
